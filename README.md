@@ -3,6 +3,14 @@
 ## Project Overview
 Built an end-to-end analytics dashboard using the Chicago Crime public API, Azure Data Factory, Azure SQL Database, and Power BI.
 
+## Power BI Dashboard File
+
+The Power BI `.pbix` file is available in the repository release section because it is larger than a normal documentation file.
+
+Download it here: https://github.com/WaqasAftab2012/chicago-crime-analysis-dashboard/releases/download/V1.0/Chicago_Crime_API.pbix
+
+**Releases → Chicago Crime Power BI Dashboard v1.0 → Chicago_Crime_API.pbix**
+
 ## Architecture
 Chicago Crime API → Azure Data Factory → Azure SQL Database → Power BI
 
