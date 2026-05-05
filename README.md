@@ -28,4 +28,4 @@ Chicago Crime API → Azure Data Factory → Azure SQL Database → Power BI
 - Which districts show different crime patterns?
 
 ## Dashboard Preview
-Insert screenshot here.
+![Chicago Crime Dashboard](images/dashboard-preview.png)
